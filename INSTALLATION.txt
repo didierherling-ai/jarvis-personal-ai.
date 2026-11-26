@@ -1,0 +1,31 @@
+JARVIS Personal AI Assistant 2.2
+
+INHALT
+- index.html: Assistent, Skill-Bibliothek, Aufgaben, Notizen, Recherche, Wissenswachstum und Research Agent
+- manifest.webmanifest: PWA-Metadaten
+- sw.js: Offline-Cache der Oberfläche
+- SKILLS.md: Fähigkeiten, Recherchequalität und Sicherheitsregeln
+
+ANDROID-INSTALLATION (kostenlos)
+1. ZIP entpacken.
+2. Dateien aus dem Ordner JARVIS_2.0 in ein eigenes öffentliches GitHub-Repository hochladen.
+3. GitHub: Settings > Pages > Deploy from a branch > main > /(root) > Save.
+4. HTTPS-Adresse in Chrome auf dem Android-Gerät öffnen.
+5. Chrome-Menü > App installieren / Zum Startbildschirm hinzufügen.
+6. Mikrofon nur bei Bedarf freigeben; HTTPS ist erforderlich.
+
+RESEARCH AGENT
+- Öffne den Tab „Research Agent“, gib eine konkrete Frage ein und starte die Recherche.
+- JARVIS fragt öffentliche GitHub-, Wikipedia- und Crossref-Schnittstellen ab.
+- Ergebnisse enthalten Quellenlinks und Abrufdaten, sofern verfügbar.
+- „Lernaufgaben aus Recherche erstellen“ legt Prüfaufgaben im Aufgabenmanager an.
+- Der Skill-Generator speichert Arbeitsanweisungen, führt aber keinen generierten Code aus.
+- Die Recherche läuft nur auf ausdrücklichen Start und nicht dauerhaft im Hintergrund.
+
+WICHTIG
+- Lokale Aufgaben, Skills, Notizen, Projekte, Wissen und Recherchehistorie werden im Browser-Speicher gehalten.
+- Regelmäßig JSON-Backup über „Daten & Hilfe“ exportieren.
+- Für Recherche ist Internet erforderlich; öffentliche APIs können Limits oder Ausfälle haben.
+- Ähnlichkeit zwischen Quellen ist keine Wahrheitsbestätigung. Prüfe Originalquellen.
+- Keine Kontozugriffe, Käufe, Posts oder Finanztransaktionen.
+- Keine kostenpflichtigen API-Schlüssel oder Abonnements eingebaut.
